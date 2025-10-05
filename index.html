@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freshers Job Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Freshers Job Finder</h2>
+    
+    <label>Company Type:</label>
+    <select id="type">
+      <option value="service">Service</option>
+      <option value="product">Product</option>
+      <option value="startup">Startup</option>
+    </select>
+    
+    <label>Package:</label>
+    <select id="package">
+      <option value="3-5">3 - 5 LPA</option>
+      <option value="5-10">5 - 10 LPA</option>
+      <option value="10+">10+ LPA</option>
+    </select>
+    
+    <label>Test Difficulty:</label>
+    <select id="difficulty">
+      <option value="easy">Easy</option>
+      <option value="medium">Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+    
+    <button onclick="findCompanies()">Find Companies</button>
+    
+    <div class="result" id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

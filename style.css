@@ -1,0 +1,86 @@
+
+body {
+  font-family: Arial, sans-serif;
+background: url('image1.jpg') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  backdrop-filter: blur(3px); 
+}
+
+
+.container {
+  background: rgba(255, 255, 255, 0.92);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+  width: 500px;
+  text-align: center;
+}
+
+
+h2 {
+  color: #333;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+
+select, button {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+
+button {
+  background: linear-gradient(90deg, #4CAF50, #45a049);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #45a049, #3e8e41);
+  transform: scale(1.02);
+}
+
+
+.result {
+  margin-top: 20px;
+  text-align: left;
+}
+
+
+.company-card {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.company-card a {
+  color: #007BFF;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.company-card a:hover {
+  text-decoration: underline;
+}
+label, select {
+  display: inline-block;
+  width: 45%;
+  margin: 8px 5px;
+  vertical-align: middle;
+}
